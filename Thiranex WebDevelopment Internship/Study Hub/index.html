@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="StudyHub - A simple online learning platform for students">
+
+    <title>StudyHub - Learn Better</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1 class="logo">📚 StudyHub</h1>
+
+        <div class="nav-links">
+            <button onclick="showPage('home')">Home</button>
+            <button onclick="showPage('courses')">Courses</button>
+            <button onclick="showPage('notes')">Notes</button>
+            <button onclick="showPage('dashboard')">Dashboard</button>
+            <button onclick="showPage('about')">About</button>
+            <button onclick="toggleDarkMode()">🌙</button>
+        </div>
+    </nav>
+</header>
+
+
+<main>
+
+    <!-- HOME -->
+    <section id="home" class="page active">
+
+        <div class="hero">
+            <div>
+                <h2>Welcome to StudyHub 🎓</h2>
+
+                <p>
+                    Learn new skills, access study notes,
+                    and improve your knowledge.
+                </p>
+
+                <button class="primary-btn"
+                        onclick="showPage('courses')">
+                    Explore Courses
+                </button>
+            </div>
+        </div>
+
+        <h2 class="section-title">Why StudyHub?</h2>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <span>📖</span>
+                <h3>Study Notes</h3>
+                <p>Access useful notes for your subjects.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>🎯</span>
+                <h3>Track Progress</h3>
+                <p>Keep track of your learning progress.</p>
+            </div>
+
+            <div class="feature-card">
+                <span>💻</span>
+                <h3>Learn Online</h3>
+                <p>Learn from anywhere using StudyHub.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COURSES -->
+    <section id="courses" class="page">
+
+        <h2>📚 Available Courses</h2>
+
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="🔍 Search courses..."
+            onkeyup="searchCourses()"
+        >
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <div class="course-icon">🌐</div>
+                <h3>HTML & CSS</h3>
+                <p>Learn how to build beautiful web pages.</p>
+                <button onclick="startCourse('HTML & CSS')">
+                    Start Course
+                </button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Learn JavaScript and make websites interactive.</p>
+                <button onclick="startCourse('JavaScript')">
+                    Start Course
+                </button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🐍</div>
+                <h3>Python</h3>
+                <p>Learn Python programming from basics.</p>
+                <button onclick="startCourse('Python')">
+                    Start Course
+                </button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🗄️</div>
+                <h3>Database</h3>
+                <p>Understand databases and SQL basics.</p>
+                <button onclick="startCourse('Database')">
+                    Start Course
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NOTES -->
+    <section id="notes" class="page">
+
+        <h2>📝 Study Notes</h2>
+
+        <div class="notes-container">
+
+            <div class="note-card">
+                <h3>HTML Notes</h3>
+                <p>
+                    HTML is used to create the structure
+                    of a web page.
+                </p>
+
+                <button onclick="readNote('HTML')">
+                    Read Notes
+                </button>
+            </div>
+
+            <div class="note-card">
+                <h3>CSS Notes</h3>
+                <p>
+                    CSS is used to style and design
+                    HTML elements.
+                </p>
+
+                <button onclick="readNote('CSS')">
+                    Read Notes
+                </button>
+            </div>
+
+            <div class="note-card">
+                <h3>JavaScript Notes</h3>
+                <p>
+                    JavaScript adds interaction and
+                    functionality to websites.
+                </p>
+
+                <button onclick="readNote('JavaScript')">
+                    Read Notes
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="page">
+
+        <h2>📊 My Dashboard</h2>
+
+        <div class="dashboard-card">
+
+            <h3>Your Learning Progress</h3>
+
+            <p>Courses Started:</p>
+
+            <h1 id="courseCount">0</h1>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="progressText">
+                Start a course to begin learning!
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="page">
+
+        <h2>ℹ️ About StudyHub</h2>
+
+        <div class="about-card">
+
+            <h3>StudyHub - Online Learning Platform</h3>
+
+            <p>
+                StudyHub is a simple educational website
+                created using HTML, CSS and JavaScript.
+            </p>
+
+            <p>
+                Students can explore courses, read notes
+                and track their learning progress.
+            </p>
+
+            <h3>Technologies Used</h3>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>LocalStorage</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>© 2026 StudyHub | Learn • Practice • Grow 🚀</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
